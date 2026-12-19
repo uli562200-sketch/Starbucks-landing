@@ -232,7 +232,7 @@ button{
     bottom: -220px;
     z-index: -10;
 
-    background: url(/images/icons/lines.svg);
+    background: url(./images/icons/lines.svg);
     background-size: contain;
     background-position: center;
     background-repeat: no-repeat;
@@ -697,7 +697,7 @@ button{
     height: 45px;
 
     display: inline-block;
-    background-image: url(/images/icons/phone.png);
+    background-image: url(./images/icons/phone.png);
     background-size: contain;
     background-position: center;
 }
@@ -737,7 +737,7 @@ button{
     right: -180px;
     bottom: -400px;
     z-index: -15;
-    background: url(/images/icons/lines.svg);
+    background: url(./images/icons/lines.svg);
     background-size: contain;
     background-position: center;
     background-repeat: no-repeat;
