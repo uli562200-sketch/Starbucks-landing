@@ -325,7 +325,7 @@ button{
     color: #fff;
     z-index: 10;
     transform: translate(-50%, -50%);
-    background-image: url(/images/icons/star.svg);
+    background-image: url(./images/icons/star.svg);
     background-size: contain;
     background-position: center;
     background-repeat: no-repeat;
@@ -642,27 +642,27 @@ button{
 }
 
 .event__price {
-    background-image: url(/images/events/1.png);
+    background-image: url(./images/events/1.png);
     grid-area: price;
 }
 
 .event__kitchen {
-    background-image: url(/images/events/2.png);
+    background-image: url(./images/events/2.png);
     grid-area: kitchen;
 }
 
 .event__social {
-    background-image: url(/images/events/3.png);
+    background-image: url(./images/events/3.png);
     grid-area: social;
 }
 
 .event__free {
-    background-image: url(/images/events/4.png);
+    background-image: url(./images/events/4.png);
     grid-area: free;
 }
 
 .event__choose {
-    background-image: url(/images/events/5.png);
+    background-image: url(./images/events/5.png);
     grid-area: choose;
 }
 
@@ -784,7 +784,7 @@ button{
     color: #fff;
     z-index: 10;
     transform: translate(-50%, -50%);
-    background-image: url(/images/icons/star.svg);
+    background-image: url(./images/icons/star.svg);
     background-size: contain;
     background-position: center;
     background-repeat: no-repeat;
