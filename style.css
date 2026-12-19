@@ -232,7 +232,7 @@ button{
     bottom: -220px;
     z-index: -10;
 
-    background: url(./images/icons/lines.svg);
+    background: url(images/icons/lines.svg);
     background-size: contain;
     background-position: center;
     background-repeat: no-repeat;
